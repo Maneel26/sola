@@ -4,6 +4,8 @@
 
 Designed and built by [Emmanuel Edokpa](https://edokpa.com), a product designer, using Claude Code. I use it every day on my iPhone.
 
+![Sola on iPhone: Home with the tax-year total and a payout on its way, Insights, and a payout's details (sample data)](docs/screens.png)
+
 ## The problem
 
 When you're paid in dollars, you don't know what you've actually earned until the money reaches your UK bank. The exchange rate moves, the payment provider keeps a cut, and keeping a tax-year total means doing sums by hand. Sola does all of that for you, with no manual logging.
