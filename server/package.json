@@ -1,0 +1,12 @@
+{
+  "name": "sola-server",
+  "private": true,
+  "type": "module",
+  "description": "Test-only dependencies; the server code itself runs in Supabase Edge Functions (Deno).",
+  "scripts": {
+    "test": "node --test parser/*.test.ts supabase/functions/*/handler.test.ts gmail-script/Code.test.ts estimate/*.test.ts push/*.test.ts"
+  },
+  "devDependencies": {
+    "http_ece": "^1.2.1"
+  }
+}
